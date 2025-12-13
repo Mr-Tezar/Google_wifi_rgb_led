@@ -45,7 +45,7 @@ cd Google_wifi_rgb_led
 The `setup_autostart.sh` script handles installation, compilation, and auto-start configuration automatically:
 
 ```bash
-chmod +x setup_autostart.sh
+chmod +x setup.sh
 ./setup_autostart.sh
 ```
 
