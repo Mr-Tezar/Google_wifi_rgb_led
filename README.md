@@ -19,7 +19,7 @@ To install Git, log in via SSH and run:
 
 ```bash
 opkg update
-opkg install git
+opkg install git git-http
 ````
 
 ---
