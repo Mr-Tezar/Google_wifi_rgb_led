@@ -46,7 +46,7 @@ The `setup.sh` script handles installation, compilation, and auto-start configur
 
 ```bash
 chmod +x setup.sh
-./setup.sh
+sh ./setup.sh
 ```
 
 ### 2. Choose installation mode
@@ -67,7 +67,7 @@ The script automatically moves the binary to `/usr/bin`, creates an init script,
 To remove the program and revert all changes:
 
 ```bash
-./setup.sh
+sh ./setup.sh
 ```
 
 Then select **3) Uninstall**.
