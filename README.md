@@ -42,11 +42,11 @@ cd Google_wifi_rgb_led
 
 ### 1. Run the setup script
 
-The `setup_autostart.sh` script handles installation, compilation, and auto-start configuration automatically:
+The `setup.sh` script handles installation, compilation, and auto-start configuration automatically:
 
 ```bash
 chmod +x setup.sh
-./setup_autostart.sh
+./setup.sh
 ```
 
 ### 2. Choose installation mode
@@ -67,7 +67,7 @@ The script automatically moves the binary to `/usr/bin`, creates an init script,
 To remove the program and revert all changes:
 
 ```bash
-./setup_autostart.sh
+./setup.sh
 ```
 
 Then select **3) Uninstall**.
