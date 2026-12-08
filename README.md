@@ -18,8 +18,8 @@ This project allows you to control the RGB LEDs on Google WiFi or similar router
 To install Git, log in via SSH and run:
 
 ```bash
-opkg update
-opkg install git git-http
+apk update
+apk add git git-http
 ````
 
 ---
